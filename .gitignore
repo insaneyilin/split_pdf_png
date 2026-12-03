@@ -1,0 +1,21 @@
+# --- Python ---
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# --- 运行时数据（不进版本库）---
+# 测试用 PDF（体积大、可能含版权材料），用 scripts/make_sample_pdf.py 生成替代
+output/
+# 网页导出的图像产物
+png_out/
+
+# --- macOS ---
+.DS_Store
+
+# --- 编辑器 ---
+.idea/
+.vscode/
